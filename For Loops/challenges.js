@@ -10,7 +10,7 @@ for (let i = 1; i = 10; i++){
 // Challenge 2: Even Numbers Only
 // Use a for loop to console.log only even numbers from 2 to 20.
 
-for (let i = 1; i = 10; i+=2){
+for (let i = 0; i = 20; i+=2){
     console.log(i);
 }
 
